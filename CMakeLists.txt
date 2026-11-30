@@ -1,11 +1,26 @@
-cmake_minimum_required(VERSION 3.21)
+cmake_minimum_required(VERSION 3.24)
 
 project(AttendanceSystem VERSION 1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
+
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+add_library(attendance_core STATIC
+    include/models/Person.h
+    include/models/Student.h
+    include/models/Teacher.h
+
+    src/models/Person.cpp
+    src/models/Student.cpp
+    src/models/Teacher.cpp
+)
+
+target_include_directories(attendance_core PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}/include
+)
 
 find_package(Qt6 REQUIRED COMPONENTS Widgets Sql)
 
@@ -16,6 +31,37 @@ qt_add_executable(attendance_system
 )
 
 target_link_libraries(attendance_system PRIVATE
+    attendance_core
     Qt6::Widgets
     Qt6::Sql
 )
+
+include(CTest)
+
+if(BUILD_TESTING)
+    include(FetchContent)
+
+    FetchContent_Declare(
+        googletest
+        URL https://github.com/google/googletest/archive/refs/tags/v1.17.0.zip
+        DOWNLOAD_EXTRACT_TIMESTAMP TRUE
+    )
+
+    set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
+
+    FetchContent_MakeAvailable(googletest)
+
+    add_executable(attendance_tests
+        tests/test_person.cpp
+        tests/test_student.cpp
+        tests/test_teacher.cpp
+    )
+
+    target_link_libraries(attendance_tests PRIVATE
+        attendance_core
+        GTest::gtest_main
+    )
+
+    include(GoogleTest)
+    gtest_discover_tests(attendance_tests)
+endif()
