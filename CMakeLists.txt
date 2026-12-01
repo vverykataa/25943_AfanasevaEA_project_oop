@@ -12,10 +12,14 @@ add_library(attendance_core STATIC
     include/models/Person.h
     include/models/Student.h
     include/models/Teacher.h
+    include/models/Group.h
+    include/models/Subject.h
 
     src/models/Person.cpp
     src/models/Student.cpp
     src/models/Teacher.cpp
+    src/models/Group.cpp
+    src/models/Subject.cpp
 )
 
 target_include_directories(attendance_core PUBLIC
@@ -55,6 +59,8 @@ if(BUILD_TESTING)
         tests/test_person.cpp
         tests/test_student.cpp
         tests/test_teacher.cpp
+        tests/test_group.cpp
+        tests/test_subject.cpp
     )
 
     target_link_libraries(attendance_tests PRIVATE
