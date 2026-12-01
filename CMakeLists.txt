@@ -27,6 +27,11 @@ add_library(attendance_core STATIC
 
     src/models/Lesson.cpp
     src/models/AttendanceRecord.cpp
+
+    include/repositories/IRepository.h
+    include/repositories/InMemoryRepository.h
+    
+    src/repositories/InMemoryRepository.cpp
 )
 
 target_include_directories(attendance_core PUBLIC
@@ -70,6 +75,7 @@ if(BUILD_TESTING)
         tests/test_subject.cpp
         tests/test_lesson.cpp
         tests/test_attendance_record.cpp
+        tests/test_repository.cpp
     )
 
     target_link_libraries(attendance_tests PRIVATE
