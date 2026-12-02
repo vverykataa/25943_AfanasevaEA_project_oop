@@ -34,12 +34,17 @@ add_library(attendance_core STATIC
     src/repositories/InMemoryRepository.cpp
 
     include/services/AttendanceService.h
-    
     src/services/AttendanceService.cpp
 
     include/repositories/SQLiteRepository.h
-
     src/repositories/SQLiteRepository.cpp
+
+    include/models/AttendanceStats.h
+    src/models/AttendanceStats.cpp
+
+    include/services/StatisticsService.h
+    src/services/StatisticsService.cpp
+
 )
 
 target_include_directories(attendance_core PUBLIC
@@ -91,6 +96,7 @@ if(BUILD_TESTING)
         tests/test_attendance_service.cpp
         tests/main.cpp
         tests/test_sqlite_repository.cpp
+        tests/test_statistics.cpp
     )
 
     target_link_libraries(attendance_tests PRIVATE
