@@ -32,6 +32,10 @@ add_library(attendance_core STATIC
     include/repositories/InMemoryRepository.h
     
     src/repositories/InMemoryRepository.cpp
+
+    include/services/AttendanceService.h
+    
+    src/services/AttendanceService.cpp
 )
 
 target_include_directories(attendance_core PUBLIC
@@ -76,6 +80,7 @@ if(BUILD_TESTING)
         tests/test_lesson.cpp
         tests/test_attendance_record.cpp
         tests/test_repository.cpp
+        tests/test_attendance_service.cpp
     )
 
     target_link_libraries(attendance_tests PRIVATE
