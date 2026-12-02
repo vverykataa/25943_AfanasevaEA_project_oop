@@ -36,6 +36,10 @@ add_library(attendance_core STATIC
     include/services/AttendanceService.h
     
     src/services/AttendanceService.cpp
+
+    include/repositories/SQLiteRepository.h
+
+    src/repositories/SQLiteRepository.cpp
 )
 
 target_include_directories(attendance_core PUBLIC
@@ -43,6 +47,10 @@ target_include_directories(attendance_core PUBLIC
 )
 
 find_package(Qt6 REQUIRED COMPONENTS Widgets Sql)
+
+target_link_libraries(attendance_core PUBLIC
+    Qt6::Sql
+)
 
 qt_standard_project_setup()
 
@@ -81,12 +89,14 @@ if(BUILD_TESTING)
         tests/test_attendance_record.cpp
         tests/test_repository.cpp
         tests/test_attendance_service.cpp
+        tests/main.cpp
+        tests/test_sqlite_repository.cpp
     )
 
     target_link_libraries(attendance_tests PRIVATE
-        attendance_core
-        GTest::gtest_main
-    )
+    attendance_core
+    GTest::gtest
+)
 
     include(GoogleTest)
     gtest_discover_tests(attendance_tests)
