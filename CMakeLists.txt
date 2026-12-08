@@ -45,6 +45,12 @@ add_library(attendance_core STATIC
     include/services/StatisticsService.h
     src/services/StatisticsService.cpp
 
+    include/services/ReportGenerator.h
+    include/services/CsvReportGenerator.h
+
+    src/services/ReportGenerator.cpp
+    src/services/CsvReportGenerator.cpp
+
 )
 
 target_include_directories(attendance_core PUBLIC
@@ -97,6 +103,7 @@ if(BUILD_TESTING)
         tests/main.cpp
         tests/test_sqlite_repository.cpp
         tests/test_statistics.cpp
+        tests/test_report.cpp
     )
 
     target_link_libraries(attendance_tests PRIVATE
