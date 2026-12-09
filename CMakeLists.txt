@@ -67,6 +67,12 @@ qt_standard_project_setup()
 
 qt_add_executable(attendance_system
     src/main.cpp
+    gui/MainWindow.h
+    gui/MainWindow.cpp
+)
+
+target_include_directories(attendance_system PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/gui
 )
 
 target_link_libraries(attendance_system PRIVATE

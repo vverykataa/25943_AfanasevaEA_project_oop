@@ -1,38 +1,53 @@
 #include <QApplication>
-#include <QWidget>
-#include <QLabel>
-#include <QPushButton>
-#include <QVBoxLayout>
+#include <QMessageBox>
+#include <QStandardPaths>
+#include <QDir>
+#include <stdexcept>
+#include "MainWindow.h"
+#include "repositories/SQLiteRepository.h"
 
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
 
-    QWidget window;
+    app.setApplicationName("AttendanceSystem");
 
-    window.setWindowTitle("Система учёта посещаемости");
-    window.resize(600, 400);
-
-    QVBoxLayout *layout = new QVBoxLayout(&window);
-
-    QLabel *title = new QLabel(
-        "Система учёта посещаемости учебных занятий"
-    );
-
-    title->setAlignment(Qt::AlignCenter);
-
-    QPushButton *button = new QPushButton("Начать работу");
-
-    layout->addWidget(title);
-    layout->addWidget(button);
-
-    QObject::connect(button, &QPushButton::clicked,
-                     title, [title]()
+    try
     {
-        title->setText("Приложение успешно работает!");
-    });
+        QString dataPath =
+            QStandardPaths::writableLocation(
+                QStandardPaths::AppDataLocation
+            );
 
-    window.show();
+        if (dataPath.isEmpty() ||
+            !QDir().mkpath(dataPath))
+        {
+            throw std::runtime_error(
+                "Cannot create data folder"
+            );
+        }
 
-    return app.exec();
+        QString fileName =
+            QDir(dataPath).filePath("attendance.db");
+
+        SQLiteRepository repository(
+            fileName.toStdString()
+        );
+
+        MainWindow window(repository);
+
+        window.show();
+
+        return app.exec();
+    }
+    catch (const std::exception &error)
+    {
+        QMessageBox::critical(
+            nullptr,
+            "Error",
+            QString::fromUtf8(error.what())
+        );
+
+        return 1;
+    }
 }
