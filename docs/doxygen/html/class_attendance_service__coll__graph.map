@@ -1,0 +1,5 @@
+<map id="AttendanceService" name="AttendanceService">
+<area shape="rect" id="Node000001" title="Manages attendance and checks data." alt="" coords="5,102,137,128"/>
+<area shape="rect" id="Node000002" href="$class_i_repository.html" title="Common interface for data storage." alt="" coords="27,5,115,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,45,74,102,68,101,69,48"/>
+</map>

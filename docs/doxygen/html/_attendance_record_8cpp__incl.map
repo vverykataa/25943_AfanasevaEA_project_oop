@@ -1,0 +1,9 @@
+<map id="src/models/AttendanceRecord.cpp" name="src/models/AttendanceRecord.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="65,5,287,31"/>
+<area shape="rect" id="Node000002" href="$_attendance_record_8h.html" title=" " alt="" coords="5,79,192,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,33,124,70,121,66,165,30"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="215,79,294,105"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="190,29,233,68,227,69,189,34"/>
+<area shape="rect" id="Node000003" href="$_attendance_status_8h.html" title=" " alt="" coords="7,153,190,178"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="100,103,101,138,96,136,97,107"/>
+</map>

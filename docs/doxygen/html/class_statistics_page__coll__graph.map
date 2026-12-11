@@ -1,0 +1,13 @@
+<map id="StatisticsPage" name="StatisticsPage">
+<area shape="rect" id="Node000001" title="Page for showing attendance statistics." alt="" coords="62,295,168,321"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,199,78,224"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,234,108,294,103,296,58,239"/>
+<area shape="rect" id="Node000003" href="$class_i_repository.html" title="Common interface for data storage." alt="" coords="156,5,244,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,42,163,94,140,152,124,233,118,296,113,294,119,232,135,151,158,92,184,47"/>
+<area shape="rect" id="Node000004" href="$class_statistics_service.html" title="Calculates attendance statistics." alt="" coords="152,199,272,224"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="204,45,214,199,209,198,200,48"/>
+<area shape="rect" id="Node000005" href="$class_attendance_service.html" title="Manages attendance and checks data." alt="" coords="289,102,420,128"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="233,37,337,101,332,102,233,42"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="192,235,129,297,126,293,186,236"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="326,135,232,200,229,196,322,138"/>
+</map>

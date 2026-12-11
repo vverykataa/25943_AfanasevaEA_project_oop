@@ -1,0 +1,20 @@
+<map id="include/services/ReportGenerator.h" name="include/services/ReportGenerator.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="326,5,552,31"/>
+<area shape="rect" id="Node000002" href="$_csv_report_generator_8h.html" title=" " alt="" coords="140,79,322,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="390,38,284,81,282,76,395,36"/>
+<area shape="rect" id="Node000007" href="$_html_report_generator_8h.html" title=" " alt="" coords="346,79,532,120"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="440,44,441,80,437,77,437,49"/>
+<area shape="rect" id="Node000009" href="$_report_generator_8cpp.html" title=" " alt="" coords="556,86,772,112"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="488,34,632,85,627,86,488,39"/>
+<area shape="rect" id="Node000003" href="$_reports_page_8h.html" title=" " alt="" coords="270,168,400,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="269,127,321,167,316,167,268,132"/>
+<area shape="rect" id="Node000006" href="$_csv_report_generator_8cpp.html" title=" " alt="" coords="5,168,246,193"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="195,128,143,169,140,165,190,131"/>
+<area shape="rect" id="Node000004" href="$_main_window_8cpp.html" title=" " alt="" coords="182,241,322,267"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="312,203,267,243,265,239,307,205"/>
+<area shape="rect" id="Node000005" href="$_reports_page_8cpp.html" title=" " alt="" coords="346,241,489,267"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="361,201,406,241,401,240,359,206"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="403,128,352,169,350,165,399,130"/>
+<area shape="rect" id="Node000008" href="$_html_report_generator_8cpp.html" title=" " alt="" coords="423,168,668,193"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="478,126,532,167,526,167,476,131"/>
+</map>

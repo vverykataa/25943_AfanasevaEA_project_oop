@@ -1,0 +1,5 @@
+<map id="SQLiteRepository" name="SQLiteRepository">
+<area shape="rect" id="Node000001" title="Stores data in a SQLite database." alt="" coords="5,79,130,105"/>
+<area shape="rect" id="Node000002" href="$class_i_repository.html" title="Common interface for data storage." alt="" coords="23,5,112,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="69,45,70,79,65,78,66,48"/>
+</map>

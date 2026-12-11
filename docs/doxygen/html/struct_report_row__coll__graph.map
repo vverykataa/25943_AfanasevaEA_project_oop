@@ -1,0 +1,5 @@
+<map id="ReportRow" name="ReportRow">
+<area shape="rect" id="Node000001" title="Stores one row of a report." alt="" coords="21,102,108,128"/>
+<area shape="rect" id="Node000002" href="$struct_attendance_stats.html" title="Stores and calculates attendance statistics." alt="" coords="5,5,124,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,45,67,102,62,101,62,48"/>
+</map>

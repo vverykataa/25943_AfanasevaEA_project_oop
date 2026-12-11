@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_report_generator.html" title="Abstract base class for report generators." alt="" coords="5,31,123,56"/>
+<area shape="rect" id="Node000001" href="$class_csv_report_generator.html" title="Creates reports in CSV format." alt="" coords="173,5,314,31"/>
+<area shape="poly" id="edge11_Node000000_Node000001" title=" " alt="" coords="138,30,175,27,170,29,139,36"/>
+<area shape="rect" id="Node000002" href="$class_html_report_generator.html" title="Creates reports in HTML format." alt="" coords="171,55,316,80"/>
+<area shape="poly" id="edge12_Node000000_Node000002" title=" " alt="" coords="138,51,173,58,168,58,138,56"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="InMemoryRepository" name="InMemoryRepository">
+<area shape="rect" id="Node000001" title="Stores data in memory." alt="" coords="5,79,148,105"/>
+<area shape="rect" id="Node000002" href="$class_i_repository.html" title="Common interface for data storage." alt="" coords="32,5,121,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,45,79,79,74,78,75,48"/>
+</map>

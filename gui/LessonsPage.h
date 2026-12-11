@@ -6,22 +6,38 @@
 
 class QTableWidget;
 
+/**
+ * @brief Page for managing lessons.
+ *
+ * Allows the user to add and view lessons.
+ */
 class LessonsPage : public QWidget
 {
 private:
-    IRepository &repository;
-    AttendanceService service;
+    IRepository &repository;   ///< Data repository.
+    AttendanceService service; ///< Attendance service.
 
-    QTableWidget *table;
+    QTableWidget *table; ///< Lessons table.
 
+    /**
+     * @brief Opens a form to add a lesson.
+     */
     void addLesson();
 
 public:
+    /**
+     * @brief Creates the lessons page.
+     * @param repository Data repository.
+     * @param parent Parent widget.
+     */
     explicit LessonsPage(
         IRepository &repository,
         QWidget *parent = nullptr
     );
 
+    /**
+     * @brief Updates the lessons table.
+     */
     void refresh();
 };
 

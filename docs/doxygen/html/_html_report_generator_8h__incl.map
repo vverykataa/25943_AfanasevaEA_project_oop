@@ -1,0 +1,17 @@
+<map id="include/services/HtmlReportGenerator.h" name="include/services/HtmlReportGenerator.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="62,5,248,46"/>
+<area shape="rect" id="Node000002" href="$_report_generator_8h.html" title=" " alt="" coords="64,94,245,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,44,157,79,152,78,154,49"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,168,59,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,123,67,162,64,158,135,118"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="83,168,141,193"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="149,118,129,156,125,153,146,122"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="164,168,233,193"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="163,117,186,154,181,154,161,122"/>
+<area shape="rect" id="Node000006" href="$_attendance_stats_8h.html" title=" " alt="" coords="256,168,432,193"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="187,118,300,161,295,163,187,123"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="236,241,302,267"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="334,193,294,233,291,228,329,195"/>
+<area shape="rect" id="Node000008" href="$_attendance_status_8h.html" title=" " alt="" coords="326,241,508,267"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="357,191,397,231,392,230,355,196"/>
+</map>

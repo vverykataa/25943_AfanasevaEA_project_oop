@@ -1,0 +1,34 @@
+<map id="include/models/AttendanceStats.h" name="include/models/AttendanceStats.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="658,5,837,46"/>
+<area shape="rect" id="Node000002" href="$_report_generator_8h.html" title=" " alt="" coords="394,94,619,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="671,52,544,96,543,91,676,50"/>
+<area shape="rect" id="Node000011" href="$_statistics_service_8h.html" title=" " alt="" coords="751,168,925,208"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="754,59,763,90,775,118,794,144,816,168,811,167,790,147,771,121,758,91,751,64"/>
+<area shape="rect" id="Node000015" href="$_attendance_stats_8cpp.html" title=" " alt="" coords="784,94,996,120"/>
+<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="797,51,871,94,866,93,796,56"/>
+<area shape="rect" id="Node000003" href="$_csv_report_generator_8h.html" title=" " alt="" coords="303,168,485,208"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="479,128,423,170,420,165,474,130"/>
+<area shape="rect" id="Node000008" href="$_html_report_generator_8h.html" title=" " alt="" coords="93,168,279,208"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="440,125,267,170,265,165,445,122"/>
+<area shape="rect" id="Node000010" href="$_report_generator_8cpp.html" title=" " alt="" coords="510,175,726,201"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="536,126,604,175,598,175,535,131"/>
+<area shape="rect" id="Node000004" href="$_reports_page_8h.html" title=" " alt="" coords="539,256,668,282"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="461,212,574,256,569,256,460,217"/>
+<area shape="rect" id="Node000007" href="$_csv_report_generator_8cpp.html" title=" " alt="" coords="274,256,514,282"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="396,222,396,257,392,254,392,226"/>
+<area shape="rect" id="Node000005" href="$_main_window_8cpp.html" title=" " alt="" coords="732,330,872,356"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="652,285,771,330,766,329,651,290"/>
+<area shape="rect" id="Node000006" href="$_reports_page_8cpp.html" title=" " alt="" coords="532,330,675,356"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="605,296,606,331,601,328,602,299"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="295,207,542,254,537,257,294,212"/>
+<area shape="rect" id="Node000009" href="$_html_report_generator_8cpp.html" title=" " alt="" coords="5,256,250,282"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="165,219,139,258,135,254,161,223"/>
+<area shape="poly" id="edge12_Node000011_Node000004" title=" " alt="" coords="768,213,641,258,639,253,763,214"/>
+<area shape="rect" id="Node000012" href="$_statistics_page_8h.html" title=" " alt="" coords="937,256,1075,282"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="894,213,983,256,978,256,893,218"/>
+<area shape="rect" id="Node000014" href="$_statistics_service_8cpp.html" title=" " alt="" coords="692,256,912,282"/>
+<area shape="poly" id="edge16_Node000011_Node000014" title=" " alt="" coords="825,221,809,258,806,254,821,224"/>
+<area shape="poly" id="edge14_Node000012_Node000005" title=" " alt="" coords="960,287,838,332,836,327,955,288"/>
+<area shape="rect" id="Node000013" href="$_statistics_page_8cpp.html" title=" " alt="" coords="930,330,1082,356"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="1008,296,1008,331,1004,328,1004,299"/>
+</map>

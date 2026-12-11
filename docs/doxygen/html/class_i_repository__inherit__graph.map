@@ -1,0 +1,7 @@
+<map id="IRepository" name="IRepository">
+<area shape="rect" id="Node000001" title="Common interface for data storage." alt="" coords="111,5,199,31"/>
+<area shape="rect" id="Node000002" href="$class_in_memory_repository.html" title="Stores data in memory." alt="" coords="5,79,148,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,41,91,81,88,76,128,42"/>
+<area shape="rect" id="Node000003" href="$class_s_q_lite_repository.html" title="Stores data in a SQLite database." alt="" coords="172,79,296,105"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,39,223,79,218,79,179,44"/>
+</map>

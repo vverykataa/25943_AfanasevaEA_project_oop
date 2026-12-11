@@ -1,0 +1,10 @@
+<map id="LessonsPage" name="LessonsPage">
+<area shape="rect" id="Node000001" title="Page for managing lessons." alt="" coords="75,199,176,224"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,102,78,128"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="63,137,117,197,112,199,61,141"/>
+<area shape="rect" id="Node000003" href="$class_i_repository.html" title="Common interface for data storage." alt="" coords="131,5,219,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="163,43,140,103,131,156,128,200,123,197,126,155,135,101,159,47"/>
+<area shape="rect" id="Node000004" href="$class_attendance_service.html" title="Manages attendance and checks data." alt="" coords="214,102,346,128"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="200,39,269,101,264,102,199,44"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="250,136,147,200,144,196,245,136"/>
+</map>

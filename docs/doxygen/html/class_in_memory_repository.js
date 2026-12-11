@@ -1,0 +1,26 @@
+var class_in_memory_repository =
+[
+    [ "~InMemoryRepository", "class_in_memory_repository.html#a7b992ad0ed64cae9f7b023fd614656af", null ],
+    [ "addGroup", "class_in_memory_repository.html#a11413026c3cdcde2b687a70eb8bc119a", null ],
+    [ "addLesson", "class_in_memory_repository.html#a94caa21ea6c7f73e58b16e50e0b876cf", null ],
+    [ "addStudent", "class_in_memory_repository.html#ace86ef470d1af783c1cee683244e81e6", null ],
+    [ "addSubject", "class_in_memory_repository.html#ac7321078f0808ab5b2eb3c162f9d47c6", null ],
+    [ "addTeacher", "class_in_memory_repository.html#a2ba17d06416ccc94eb44bf2194dd17ae", null ],
+    [ "getAttendance", "class_in_memory_repository.html#a4048dcd39e6c72d7852a97529528b9b1", null ],
+    [ "getGroups", "class_in_memory_repository.html#a01630aec9c1eff7a337664918b9621ad", null ],
+    [ "getLessons", "class_in_memory_repository.html#a0ab0097714ced35f0602c3ab83ece15b", null ],
+    [ "getStudents", "class_in_memory_repository.html#a655ba714e0a0169d6f5af06bc347c234", null ],
+    [ "getSubjects", "class_in_memory_repository.html#aad69e91e58765287b03ed7f2618a5454", null ],
+    [ "getTeachers", "class_in_memory_repository.html#a586784520ae0429efdf1d5eb5f45aac0", null ],
+    [ "removeStudent", "class_in_memory_repository.html#a91222908eb93cb8e521f5703b764f930", null ],
+    [ "removeTeacher", "class_in_memory_repository.html#a866b4f0986332c1b61409e598d8d9280", null ],
+    [ "saveAttendance", "class_in_memory_repository.html#a70fe8efb47fc26d8a7f55f834e9d0e87", null ],
+    [ "updateStudent", "class_in_memory_repository.html#a5a06fd3e69581e00e5dfadc21ebeade0", null ],
+    [ "updateTeacher", "class_in_memory_repository.html#a5294e2bc1969c4c4d341973a5117efbe", null ],
+    [ "attendance", "class_in_memory_repository.html#a3b12b8573b5cba9fd25aff8b1f4b9a16", null ],
+    [ "groups", "class_in_memory_repository.html#a10829c3226d7c74fa4c66a8ad51d1385", null ],
+    [ "lessons", "class_in_memory_repository.html#a39a0aabaa1237f37b05b47457173fa31", null ],
+    [ "students", "class_in_memory_repository.html#a97aaec080380652b81b26a03ac0acecc", null ],
+    [ "subjects", "class_in_memory_repository.html#a4b3e96c32a5539f6e3370a04d6cb6997", null ],
+    [ "teachers", "class_in_memory_repository.html#a32a2644160e4576cb3c177033ecf94bd", null ]
+];

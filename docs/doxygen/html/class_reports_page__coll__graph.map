@@ -1,0 +1,20 @@
+<map id="ReportsPage" name="ReportsPage">
+<area shape="rect" id="Node000001" title="Page for creating attendance reports." alt="" coords="164,295,261,321"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,199,78,224"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,234,78,253,98,269,130,285,166,298,160,298,128,290,95,274,74,257,59,239"/>
+<area shape="rect" id="Node000003" href="$class_i_repository.html" title="Common interface for data storage." alt="" coords="156,5,244,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="184,41,164,81,145,126,135,175,136,200,143,223,154,244,168,263,199,295,194,295,164,267,149,247,138,225,131,200,130,175,140,124,159,78,181,46"/>
+<area shape="rect" id="Node000004" href="$class_statistics_service.html" title="Calculates attendance statistics." alt="" coords="152,199,272,224"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="204,45,214,199,209,198,200,48"/>
+<area shape="rect" id="Node000005" href="$class_attendance_service.html" title="Manages attendance and checks data." alt="" coords="289,102,420,128"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="233,37,337,101,332,102,233,42"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="214,238,215,296,210,293,210,241"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="326,135,232,200,229,196,322,138"/>
+<area shape="rect" id="Node000006" href="$class_csv_report_generator.html" title="Creates reports in CSV format." alt="" coords="296,199,438,224"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="337,232,233,297,231,292,332,233"/>
+<area shape="rect" id="Node000007" href="$class_report_generator.html" title="Abstract base class for report generators." alt="" coords="460,102,578,128"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="489,135,388,200,385,196,484,137"/>
+<area shape="rect" id="Node000008" href="$class_html_report_generator.html" title="Creates reports in HTML format." alt="" coords="462,199,608,224"/>
+<area shape="poly" id="edge10_Node000008_Node000007" title=" " alt="" coords="525,141,535,199,530,197,522,145"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="494,230,376,274,262,301,261,295,374,269,489,231"/>
+</map>

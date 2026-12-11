@@ -1,0 +1,8 @@
+<map id="StatisticsService" name="StatisticsService">
+<area shape="rect" id="Node000001" title="Calculates attendance statistics." alt="" coords="5,199,126,224"/>
+<area shape="rect" id="Node000002" href="$class_i_repository.html" title="Common interface for data storage." alt="" coords="21,5,110,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="62,43,60,85,59,128,66,199,61,198,54,128,55,84,61,49"/>
+<area shape="rect" id="Node000003" href="$class_attendance_service.html" title="Manages attendance and checks data." alt="" coords="133,102,264,128"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="95,37,184,100,179,103,94,43"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,138,84,200,81,196,167,135"/>
+</map>

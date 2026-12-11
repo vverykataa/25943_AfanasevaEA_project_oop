@@ -1,0 +1,23 @@
+<map id="src/services/ReportGenerator.cpp" name="src/services/ReportGenerator.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="241,5,458,31"/>
+<area shape="rect" id="Node000002" href="$_report_generator_8h.html" title=" " alt="" coords="64,79,245,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="314,33,203,76,201,71,318,30"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="269,79,334,105"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="343,29,320,68,316,64,339,33"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="358,79,439,105"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="358,29,384,67,379,66,357,34"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="464,79,542,105"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="376,29,466,72,460,73,375,34"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,153,59,178"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,108,67,147,64,143,135,103"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="83,153,141,178"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="149,103,129,141,125,138,146,107"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="164,153,233,178"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="163,102,186,139,181,139,161,107"/>
+<area shape="rect" id="Node000006" href="$_attendance_stats_8h.html" title=" " alt="" coords="256,153,432,178"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="187,103,300,146,295,148,187,108"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="236,226,302,252"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="334,178,294,218,291,213,329,180"/>
+<area shape="rect" id="Node000008" href="$_attendance_status_8h.html" title=" " alt="" coords="326,226,508,252"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="357,176,397,216,392,215,355,181"/>
+</map>

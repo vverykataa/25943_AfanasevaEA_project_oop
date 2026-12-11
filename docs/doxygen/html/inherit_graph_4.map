@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_i_repository.html" title="Common interface for data storage." alt="" coords="5,31,94,56"/>
+<area shape="rect" id="Node000001" href="$class_in_memory_repository.html" title="Stores data in memory." alt="" coords="142,5,284,31"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="109,32,144,28,139,30,110,37"/>
+<area shape="rect" id="Node000002" href="$class_s_q_lite_repository.html" title="Stores data in a SQLite database." alt="" coords="151,55,275,80"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="110,50,153,58,148,59,109,55"/>
+</map>

@@ -1,0 +1,26 @@
+var annotated_dup =
+[
+    [ "AttendancePage", "class_attendance_page.html", "class_attendance_page" ],
+    [ "AttendanceRecord", "class_attendance_record.html", "class_attendance_record" ],
+    [ "AttendanceService", "class_attendance_service.html", "class_attendance_service" ],
+    [ "AttendanceStats", "struct_attendance_stats.html", "struct_attendance_stats" ],
+    [ "CsvReportGenerator", "class_csv_report_generator.html", "class_csv_report_generator" ],
+    [ "Group", "class_group.html", "class_group" ],
+    [ "HtmlReportGenerator", "class_html_report_generator.html", "class_html_report_generator" ],
+    [ "InMemoryRepository", "class_in_memory_repository.html", "class_in_memory_repository" ],
+    [ "IRepository", "class_i_repository.html", "class_i_repository" ],
+    [ "Lesson", "class_lesson.html", "class_lesson" ],
+    [ "LessonsPage", "class_lessons_page.html", "class_lessons_page" ],
+    [ "MainWindow", "class_main_window.html", "class_main_window" ],
+    [ "PeoplePage", "class_people_page.html", "class_people_page" ],
+    [ "Person", "class_person.html", "class_person" ],
+    [ "ReportGenerator", "class_report_generator.html", "class_report_generator" ],
+    [ "ReportRow", "struct_report_row.html", "struct_report_row" ],
+    [ "ReportsPage", "class_reports_page.html", "class_reports_page" ],
+    [ "SQLiteRepository", "class_s_q_lite_repository.html", "class_s_q_lite_repository" ],
+    [ "StatisticsPage", "class_statistics_page.html", "class_statistics_page" ],
+    [ "StatisticsService", "class_statistics_service.html", "class_statistics_service" ],
+    [ "Student", "class_student.html", "class_student" ],
+    [ "Subject", "class_subject.html", "class_subject" ],
+    [ "Teacher", "class_teacher.html", "class_teacher" ]
+];

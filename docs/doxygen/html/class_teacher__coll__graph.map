@@ -1,0 +1,5 @@
+<map id="Teacher" name="Teacher">
+<area shape="rect" id="Node000001" title="Stores information about a teacher." alt="" coords="5,79,73,105"/>
+<area shape="rect" id="Node000002" href="$class_person.html" title="Abstract base class for students and teachers." alt="" coords="8,5,70,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="41,45,42,79,36,78,37,48"/>
+</map>
