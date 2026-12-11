@@ -5,9 +5,10 @@
 #include "repositories/IRepository.h"
 #include "services/StatisticsService.h"
 #include "services/CsvReportGenerator.h"
+#include "services/HtmlReportGenerator.h"
 
 class QComboBox;
-class QPlainTextEdit;
+class QTextBrowser;
 class QPushButton;
 class QLabel;
 
@@ -16,14 +17,21 @@ class ReportsPage : public QWidget
 private:
     IRepository &repository;
     StatisticsService service;
+
     CsvReportGenerator generator;
+    HtmlReportGenerator htmlGenerator;
 
     QComboBox *typeBox;
-    QPlainTextEdit *preview;
+    QComboBox *formatBox;
+
+    QTextBrowser *preview;
+
     QPushButton *saveButton;
     QLabel *countLabel;
 
     std::vector<ReportRow> rows;
+
+    const ReportGenerator &selectedGenerator() const;
 
     void saveReport();
 
