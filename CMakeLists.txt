@@ -67,8 +67,24 @@ qt_standard_project_setup()
 
 qt_add_executable(attendance_system
     src/main.cpp
+
     gui/MainWindow.h
     gui/MainWindow.cpp
+
+    gui/PeoplePage.h
+    gui/PeoplePage.cpp
+
+    gui/LessonsPage.h
+    gui/LessonsPage.cpp
+
+    gui/AttendancePage.h
+    gui/AttendancePage.cpp
+
+    gui/StatisticsPage.h
+    gui/StatisticsPage.cpp
+
+    gui/ReportsPage.h
+    gui/ReportsPage.cpp
 )
 
 target_include_directories(attendance_system PRIVATE

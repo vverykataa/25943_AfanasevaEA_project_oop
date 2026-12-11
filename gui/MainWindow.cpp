@@ -1,4 +1,9 @@
 #include "MainWindow.h"
+#include "PeoplePage.h"
+#include "LessonsPage.h"
+#include "AttendancePage.h"
+#include "StatisticsPage.h"
+#include "ReportsPage.h"
 #include <QWidget>
 #include <QLabel>
 #include <QListWidget>
@@ -71,16 +76,12 @@ namespace
             table->setItem(
                 row, 0,
                 new QTableWidgetItem(
-                    QString::number(item.getId())
-                )
-            );
+                    QString::number(item.getId())));
 
             table->setItem(
                 row, 1,
                 new QTableWidgetItem(
-                    QString::fromStdString(item.getName())
-                )
-            );
+                    QString::fromStdString(item.getName())));
         }
     }
 }
@@ -113,22 +114,19 @@ MainWindow::MainWindow(
     sidebar->setStyleSheet(
         "QWidget#sidebar {"
         " background-color: #202938;"
-        "}"
-    );
+        "}");
 
     QVBoxLayout *sideLayout = new QVBoxLayout(sidebar);
 
     sideLayout->setContentsMargins(12, 20, 12, 12);
 
     QLabel *appTitle = new QLabel(
-        "Student Attendance"
-    );
+        "Student Attendance");
 
     appTitle->setStyleSheet(
         "color: white;"
         "font-size: 17px;"
-        "font-weight: bold;"
-    );
+        "font-weight: bold;");
 
     sideLayout->addWidget(appTitle);
 
@@ -136,17 +134,15 @@ MainWindow::MainWindow(
 
     navigation = new QListWidget;
 
-    navigation->addItems({
-        "Home",
-        "Students",
-        "Teachers",
-        "Groups",
-        "Subjects",
-        "Lessons",
-        "Attendance",
-        "Statistics",
-        "Reports"
-    });
+    navigation->addItems({"Home",
+                          "Students",
+                          "Teachers",
+                          "Groups",
+                          "Subjects",
+                          "Lessons",
+                          "Attendance",
+                          "Statistics",
+                          "Reports"});
 
     navigation->setStyleSheet(
         "QListWidget {"
@@ -166,8 +162,7 @@ MainWindow::MainWindow(
         "}"
         "QListWidget::item:hover:!selected {"
         " background-color: #303d50;"
-        "}"
-    );
+        "}");
 
     sideLayout->addWidget(navigation);
 
@@ -175,23 +170,28 @@ MainWindow::MainWindow(
 
     version->setStyleSheet(
         "color: #a0aec0;"
-        "font-size: 12px;"
-    );
+        "font-size: 12px;");
 
     sideLayout->addWidget(version);
 
     pages = new QStackedWidget;
 
+    studentsPage = new PeoplePage(repository, true);
+    teachersPage = new PeoplePage(repository, false);
+
     pages->addWidget(createHomePage());
-    pages->addWidget(createEmptyPage("Students"));
-    pages->addWidget(createEmptyPage("Teachers"));
+    pages->addWidget(studentsPage);
+    pages->addWidget(teachersPage);
     pages->addWidget(createDirectoryPage(true));
     pages->addWidget(createDirectoryPage(false));
-    pages->addWidget(createEmptyPage("Lessons"));
-    pages->addWidget(createEmptyPage("Attendance"));
-    pages->addWidget(createEmptyPage("Statistics"));
-    pages->addWidget(createEmptyPage("Reports"));
-
+    lessonsPage = new LessonsPage(repository);
+    pages->addWidget(lessonsPage);
+    attendancePage = new AttendancePage(repository);
+    pages->addWidget(attendancePage);
+    statisticsPage = new StatisticsPage(repository);
+    pages->addWidget(statisticsPage);
+    reportsPage = new ReportsPage(repository);
+    pages->addWidget(reportsPage);
     layout->addWidget(sidebar);
     layout->addWidget(pages, 1);
 
@@ -199,8 +199,7 @@ MainWindow::MainWindow(
         navigation,
         &QListWidget::currentRowChanged,
         this,
-        &MainWindow::openPage
-    );
+        &MainWindow::openPage);
 
     navigation->setCurrentRow(0);
 }
@@ -217,8 +216,7 @@ QWidget *MainWindow::createHomePage()
     layout->addWidget(createTitle("Dashboard"));
 
     layout->addWidget(
-        new QLabel("Welcome to the attendance system")
-    );
+        new QLabel("Welcome to the attendance system"));
 
     QGridLayout *grid = new QGridLayout;
 
@@ -229,8 +227,7 @@ QWidget *MainWindow::createHomePage()
         "Teachers",
         "Groups",
         "Subjects",
-        "Lessons"
-    };
+        "Lessons"};
 
     for (int i = 0; i < 5; i++)
     {
@@ -242,15 +239,13 @@ QWidget *MainWindow::createHomePage()
             "QFrame#statCard {"
             " border: 1px solid #a0aec0;"
             " border-radius: 10px;"
-            "}"
-        );
+            "}");
 
         QVBoxLayout *cardLayout =
             new QVBoxLayout(card);
 
         cardLayout->setContentsMargins(
-            20, 20, 20, 20
-        );
+            20, 20, 20, 20);
 
         QLabel *name = new QLabel(names[i]);
 
@@ -288,8 +283,7 @@ QWidget *MainWindow::createEmptyPage(
     layout->addWidget(createTitle(name));
 
     layout->addWidget(
-        new QLabel("This page is not ready yet.")
-    );
+        new QLabel("This page is not ready yet."));
 
     layout->addStretch();
 
@@ -313,8 +307,7 @@ QWidget *MainWindow::createDirectoryPage(
     QHBoxLayout *buttons = new QHBoxLayout;
 
     QPushButton *addButton = new QPushButton(
-        groups ? "Add group" : "Add subject"
-    );
+        groups ? "Add group" : "Add subject");
 
     QPushButton *refreshButton =
         new QPushButton("Refresh");
@@ -329,34 +322,27 @@ QWidget *MainWindow::createDirectoryPage(
 
     table->setColumnCount(2);
 
-    table->setHorizontalHeaderLabels({
-        "ID",
-        "Name"
-    });
+    table->setHorizontalHeaderLabels({"ID",
+                                      "Name"});
 
     table->setEditTriggers(
-        QAbstractItemView::NoEditTriggers
-    );
+        QAbstractItemView::NoEditTriggers);
 
     table->setSelectionBehavior(
-        QAbstractItemView::SelectRows
-    );
+        QAbstractItemView::SelectRows);
 
     table->setSelectionMode(
-        QAbstractItemView::SingleSelection
-    );
+        QAbstractItemView::SingleSelection);
 
     table->setAlternatingRowColors(true);
 
     table->verticalHeader()->setVisible(false);
 
     table->horizontalHeader()->setSectionResizeMode(
-        0, QHeaderView::ResizeToContents
-    );
+        0, QHeaderView::ResizeToContents);
 
     table->horizontalHeader()->setSectionResizeMode(
-        1, QHeaderView::Stretch
-    );
+        1, QHeaderView::Stretch);
 
     layout->addWidget(table);
 
@@ -376,8 +362,7 @@ QWidget *MainWindow::createDirectoryPage(
         [this, groups]()
         {
             addDirectoryItem(groups);
-        }
-    );
+        });
 
     connect(
         refreshButton,
@@ -386,8 +371,7 @@ QWidget *MainWindow::createDirectoryPage(
         [this, groups]()
         {
             openPage(groups ? 3 : 4);
-        }
-    );
+        });
 
     return page;
 }
@@ -395,24 +379,19 @@ QWidget *MainWindow::createDirectoryPage(
 void MainWindow::refreshHome()
 {
     homeValues[0]->setText(
-        QString::number(repository.getStudents().size())
-    );
+        QString::number(repository.getStudents().size()));
 
     homeValues[1]->setText(
-        QString::number(repository.getTeachers().size())
-    );
+        QString::number(repository.getTeachers().size()));
 
     homeValues[2]->setText(
-        QString::number(repository.getGroups().size())
-    );
+        QString::number(repository.getGroups().size()));
 
     homeValues[3]->setText(
-        QString::number(repository.getSubjects().size())
-    );
+        QString::number(repository.getSubjects().size()));
 
     homeValues[4]->setText(
-        QString::number(repository.getLessons().size())
-    );
+        QString::number(repository.getLessons().size()));
 }
 
 void MainWindow::refreshDirectory(bool groups)
@@ -421,15 +400,13 @@ void MainWindow::refreshDirectory(bool groups)
     {
         fillTable(
             groupsTable,
-            repository.getGroups()
-        );
+            repository.getGroups());
     }
     else
     {
         fillTable(
             subjectsTable,
-            repository.getSubjects()
-        );
+            repository.getSubjects());
     }
 }
 
@@ -443,8 +420,7 @@ void MainWindow::addDirectoryItem(bool groups)
         "Name:",
         QLineEdit::Normal,
         QString(),
-        &ok
-    );
+        &ok);
 
     if (!ok)
     {
@@ -458,16 +434,14 @@ void MainWindow::addDirectoryItem(bool groups)
             int id = nextId(repository.getGroups());
 
             service.addGroup(
-                Group(id, name.trimmed().toStdString())
-            );
+                Group(id, name.trimmed().toStdString()));
         }
         else
         {
             int id = nextId(repository.getSubjects());
 
             service.addSubject(
-                Subject(id, name.trimmed().toStdString())
-            );
+                Subject(id, name.trimmed().toStdString()));
         }
 
         refreshDirectory(groups);
@@ -478,8 +452,7 @@ void MainWindow::addDirectoryItem(bool groups)
         QMessageBox::warning(
             this,
             "Error",
-            QString::fromUtf8(error.what())
-        );
+            QString::fromUtf8(error.what()));
     }
 }
 
@@ -496,17 +469,37 @@ void MainWindow::openPage(int index)
     {
         switch (index)
         {
-            case 0:
-                refreshHome();
-                break;
+        case 0:
+            refreshHome();
+            break;
 
-            case 3:
-                refreshDirectory(true);
-                break;
+        case 1:
+            studentsPage->refresh();
+            break;
 
-            case 4:
-                refreshDirectory(false);
-                break;
+        case 2:
+            teachersPage->refresh();
+            break;
+
+        case 3:
+            refreshDirectory(true);
+            break;
+
+        case 4:
+            refreshDirectory(false);
+            break;
+        case 5:
+            lessonsPage->refresh();
+            break;
+        case 6:
+            attendancePage->refresh();
+            break;
+        case 7:
+            statisticsPage->refresh();
+            break;
+        case 8:
+            reportsPage->refresh();
+            break;
         }
     }
     catch (const std::exception &error)
@@ -514,7 +507,6 @@ void MainWindow::openPage(int index)
         QMessageBox::warning(
             this,
             "Error",
-            QString::fromUtf8(error.what())
-        );
+            QString::fromUtf8(error.what()));
     }
 }

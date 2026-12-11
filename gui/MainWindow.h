@@ -9,6 +9,11 @@ class QListWidget;
 class QStackedWidget;
 class QLabel;
 class QTableWidget;
+class PeoplePage;
+class LessonsPage;
+class AttendancePage;
+class StatisticsPage;
+class ReportsPage;
 
 class MainWindow : public QMainWindow
 {
@@ -27,6 +32,17 @@ private:
     QWidget *createHomePage();
     QWidget *createEmptyPage(const QString &name);
     QWidget *createDirectoryPage(bool groups);
+
+    PeoplePage *studentsPage = nullptr;
+    PeoplePage *teachersPage = nullptr;
+
+    LessonsPage *lessonsPage = nullptr;
+
+    AttendancePage *attendancePage = nullptr;
+
+    StatisticsPage *statisticsPage = nullptr;
+
+    ReportsPage *reportsPage = nullptr;
 
     void refreshHome();
     void refreshDirectory(bool groups);
