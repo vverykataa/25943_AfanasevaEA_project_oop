@@ -140,3 +140,20 @@ if(BUILD_TESTING)
     include(GoogleTest)
     gtest_discover_tests(attendance_tests)
 endif()
+
+option(ENABLE_COVERAGE "Enable code coverage" OFF)
+
+if(ENABLE_COVERAGE)
+    if(NOT CMAKE_CXX_COMPILER_ID MATCHES "Clang")
+        message(FATAL_ERROR "Coverage requires Clang")
+    endif()
+
+    target_compile_options(attendance_core PRIVATE
+        -fprofile-instr-generate
+        -fcoverage-mapping
+    )
+
+    target_link_options(attendance_core INTERFACE
+        -fprofile-instr-generate
+    )
+endif()
